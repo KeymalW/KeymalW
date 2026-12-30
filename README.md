@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/garden-banner.svg" alt="Keymal's Digital Garden" width="100%"/>
+<img src="./garden-banner.svg" alt="Keymal's Digital Garden" width="100%"/>
 
 # ✨ Hi, I'm KeymalLy
 
