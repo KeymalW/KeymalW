@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2588c7"/><stop offset="1" stop-color="#8bd0e8"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#72bd70"/><stop offset="1" stop-color="#2d8b4c"/></linearGradient>
+  <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9b43"/><stop offset="1" stop-color="#176b36"/></linearGradient>
+</defs>
+<rect width="1200" height="430" rx="28" fill="url(#sky)"/>
+<circle cx="1010" cy="90" r="43" fill="#ffe58a" opacity=".95"/>
+<g fill="#fff" opacity=".9">
+ <ellipse cx="830" cy="92" rx="65" ry="23"/><ellipse cx="875" cy="80" rx="48" ry="30"/><ellipse cx="918" cy="95" rx="57" ry="21"/>
+ <ellipse cx="250" cy="125" rx="43" ry="15"/><ellipse cx="285" cy="113" rx="35" ry="22"/><ellipse cx="320" cy="127" rx="40" ry="14"/>
+</g>
+<path d="M0 245 Q160 180 320 240 T650 230 T950 220 T1200 235 V430 H0Z" fill="#8bc77b"/>
+<path d="M0 285 Q180 225 370 278 T760 265 T1200 275 V430 H0Z" fill="url(#hill)"/>
+<rect y="320" width="1200" height="110" fill="url(#grass)"/>
+<!-- trees -->
+<g>
+ <rect x="170" y="240" width="18" height="95" fill="#765033"/><circle cx="179" cy="220" r="48" fill="#287c42"/><circle cx="145" cy="235" r="28" fill="#338d49"/>
+ <rect x="365" y="270" width="14" height="68" fill="#765033"/><circle cx="372" cy="254" r="35" fill="#2b8044"/>
+ <rect x="900" y="245" width="18" height="90" fill="#765033"/><circle cx="909" cy="224" r="46" fill="#287c42"/><circle cx="940" cy="239" r="27" fill="#338d49"/>
+</g>
+<!-- little house -->
+<g transform="translate(1010 235)">
+ <rect x="0" y="42" width="105" height="83" rx="3" fill="#f5e8c9"/>
+ <path d="M-12 45 L52 -5 L117 45Z" fill="#c86f4e"/>
+ <rect x="42" y="78" width="25" height="47" fill="#79543c"/>
+ <rect x="12" y="61" width="22" height="20" fill="#8bd2e8"/>
+</g>
+<!-- flowers and grass -->
+<g stroke="#c7e69a" stroke-width="4" fill="none">
+ <path d="M80 390q-5-40 4-70 M120 400q10-45 0-78 M450 395q-5-55 5-92 M720 398q8-50 0-86 M820 398q-5-48 7-80 M1155 395q-8-42 2-75"/>
+</g>
+<g fill="#ffe27a">
+ <circle cx="84" cy="316" r="8"/><circle cx="120" cy="322" r="7"/><circle cx="455" cy="303" r="8"/><circle cx="720" cy="312" r="7"/><circle cx="827" cy="318" r="8"/><circle cx="1157" cy="312" r="8"/>
+</g>
+<g fill="#ffffff" font-family="monospace">
+ <text x="48" y="55" font-size="17" letter-spacing="3" opacity=".95">KEYMAL'S DIGITAL GARDEN</text>
+ <text x="48" y="390" font-size="15" letter-spacing="1" opacity=".95">ONE COMMIT AT A TIME • KEEP GROWING</text>
+</g>
+</svg>

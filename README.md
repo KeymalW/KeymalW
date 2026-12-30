@@ -1,61 +1,66 @@
-<h1 align="center">✨ Hi, I'm Keymal ✨</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend+Developer;Frontend+Developer;Laravel+Learner;AI+Enthusiast;Web+Developer&center=true&width=500&height=50">
-</p>
+<img src="./assets/garden-banner.svg" alt="Keymal's Digital Garden" width="100%"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KeymalW&label=Profile%20Views&color=0e75b6&style=flat" alt="Visitor Badge" />
-</p>
+# ✨ Hi, I'm KeymalLy
 
-<h3 align="center">Backend Developer | Frontend Developer | Laravel Learner | AI Enthusiast | Web Developer</h3>
+### Backend Developer · Frontend Developer · Web Development Learner
 
-<p align="center">
-  Passionate about coding, backend & frontend development, and exploring AI technology 🚀
-</p>
+Building things for the web, learning every day, and growing one commit at a time 🌱
+
+[![GitHub](https://img.shields.io/badge/GitHub-KeymalW-181717?style=for-the-badge&logo=github)](https://github.com/KeymalW)
+
+</div>
 
 ---
 
-## About Me
+## 🌿 About Me
 
-- 🌱 Learning Laravel, Backend & Frontend Development
-- 💻 Focus on Web Development
-- 🤖 Interested in AI and Automation
-- ⚡ Love coding and building projects
+- 💻 Interested in **backend and frontend web development**.
+- 🌱 Currently learning and exploring **Laravel, Go, React, and modern frontend tools**.
+- 🤖 Interested in **AI and automation**.
+- 🛠️ Enjoy learning by building projects and experimenting with new technologies.
+
+## 🧰 Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,go,js,ts,html,css,react,git,github,vscode" />
+</p>
+
+## 🪴 Selected Repositories
+
+| Repository | Description |
+|---|---|
+| [Tugas-GIT-](https://github.com/KeymalW/Tugas-GIT-) | Git practice and learning |
+| [tugas-html-petanikode](https://github.com/KeymalW/tugas-html-petanikode) | HTML practice and notes |
+| [tugas-css-petanikode](https://github.com/KeymalW/tugas-css-petanikode) | CSS practice |
+| [Javascript_Petanikode](https://github.com/KeymalW/Javascript_Petanikode) | JavaScript learning |
+| [PHP_PetaniKode](https://github.com/KeymalW/PHP_PetaniKode) | PHP learning |
+
+> You can replace or add repositories here as your portfolio grows.
+
+## 🌱 Garden Beds — GitHub Language Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KeymalW&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=7EE787&text_color=C9D1D9" height="170" alt="Top languages"/>
+</div>
+
+## 🌳 Growing Season — Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KeymalW&bg_color=0d1117&color=7ee787&line=3fb950&point=f0e68c&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=KeymalW&theme=dark&hide_border=true&background=0D1117&ring=7EE787&fire=F0E68C&currStreakLabel=7EE787" alt="GitHub streak stats"/>
+</div>
 
 ---
 
-## Tech Stack
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,github,vscode" />
-</p>
+**Thanks for visiting my digital garden!** 🌻
 
----
+*Every small commit is a step forward.*
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://ghrs.vercel.app/api?username=KeymalW&show_icons=true&theme=tokyonight" alt="KeymalW's GitHub Stats" />
-  <img src="https://ghrs.vercel.app/api/top-langs/?username=KeymalW&layout=compact&theme=tokyonight&show_icons=true" alt="KeymalW's Top Languages" />
-</p>
-
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KeymalW&theme=tokyo-night&hide_border=true" alt="KeymalW's Contribution Activity" />
-</p>
-
----
-
-## 📫 Let's Connect!
-
-<p align="center">
-  <a href="mailto:keymalwijaya@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://instagram.com/malls_cy">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+</div>
