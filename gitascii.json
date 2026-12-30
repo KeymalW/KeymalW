@@ -1,0 +1,131 @@
+{
+  "username": "KeymalW",
+  "widgets": [
+    {
+      "widgetId": "minecraft-server",
+      "name": "Minecraft-server Widget",
+      "position": {
+        "x": 16,
+        "y": 0
+      },
+      "size": {
+        "width": 768,
+        "height": 110
+      },
+      "config": {
+        "mcBiome": "meadow"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1798609654082_0"
+    },
+    {
+      "widgetId": "minecraft-hud",
+      "name": "Minecraft-hud Widget",
+      "position": {
+        "x": 16,
+        "y": 122
+      },
+      "size": {
+        "width": 768,
+        "height": 192
+      },
+      "config": {
+        "mcBiome": "meadow"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798609654083_1"
+    },
+    {
+      "widgetId": "minecraft-inventory",
+      "name": "Minecraft-inventory Widget",
+      "position": {
+        "x": 16,
+        "y": 326
+      },
+      "size": {
+        "width": 768,
+        "height": 155
+      },
+      "config": {
+        "mcBiome": "meadow",
+        "mcEdition": "expedition"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1798609654083_2"
+    },
+    {
+      "widgetId": "minecraft-chat",
+      "name": "Minecraft-chat Widget",
+      "position": {
+        "x": 16,
+        "y": 493
+      },
+      "size": {
+        "width": 768,
+        "height": 155
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1798609654083_3"
+    },
+    {
+      "widgetId": "minecraft-achievement",
+      "name": "Minecraft-achievement Widget",
+      "position": {
+        "x": 16,
+        "y": 660
+      },
+      "size": {
+        "width": 768,
+        "height": 96
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 5,
+      "instanceId": "widget_1798609654083_4"
+    },
+    {
+      "widgetId": "minecraft-death-screen",
+      "name": "Minecraft-death-screen Widget",
+      "position": {
+        "x": 16,
+        "y": 768
+      },
+      "size": {
+        "width": 768,
+        "height": 110
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1798609654083_5"
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#101c16",
+    "textColor": "#f7fbf3",
+    "accentColor": "#b5eb76",
+    "borderColor": "#31533a",
+    "fontFamily": "'Courier New', Courier, monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "minecraft"
+  },
+  "templateId": "minecraft",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798609823586_hb750",
+    "updatedAt": "2026-12-30T05:50:25.646Z"
+  }
+}
