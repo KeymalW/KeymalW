@@ -2,113 +2,61 @@
   "username": "KeymalW",
   "widgets": [
     {
-      "widgetId": "minecraft-server",
-      "name": "Minecraft-server Widget",
-      "position": {
-        "x": 16,
-        "y": 0
-      },
-      "size": {
-        "width": 768,
-        "height": 110
-      },
-      "config": {
-        "mcBiome": "meadow"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 1,
-      "instanceId": "widget_1798609654082_0"
-    },
-    {
-      "widgetId": "minecraft-hud",
-      "name": "Minecraft-hud Widget",
-      "position": {
-        "x": 16,
-        "y": 122
-      },
-      "size": {
-        "width": 768,
-        "height": 192
-      },
-      "config": {
-        "mcBiome": "meadow"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 2,
-      "instanceId": "widget_1798609654083_1"
-    },
-    {
       "widgetId": "minecraft-inventory",
       "name": "Minecraft-inventory Widget",
       "position": {
         "x": 16,
-        "y": 326
+        "y": 16
       },
       "size": {
         "width": 768,
-        "height": 155
+        "height": 184
       },
       "config": {
-        "mcBiome": "meadow",
-        "mcEdition": "expedition"
+        "mcBiome": "cavern"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 3,
-      "instanceId": "widget_1798609654083_2"
+      "zIndex": 1,
+      "instanceId": "widget_1798689601049_0"
+    },
+    {
+      "widgetId": "minecraft-freight",
+      "name": "Minecraft-freight Widget",
+      "position": {
+        "x": 16,
+        "y": 212
+      },
+      "size": {
+        "width": 768,
+        "height": 142
+      },
+      "config": {
+        "mcBiome": "cavern"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798689601049_1"
     },
     {
       "widgetId": "minecraft-chat",
       "name": "Minecraft-chat Widget",
       "position": {
         "x": 16,
-        "y": 493
+        "y": 366
       },
       "size": {
         "width": 768,
-        "height": 155
+        "height": 186
       },
-      "config": {},
+      "config": {
+        "mcBiome": "cavern"
+      },
       "locked": false,
       "visible": true,
-      "zIndex": 4,
-      "instanceId": "widget_1798609654083_3"
-    },
-    {
-      "widgetId": "minecraft-achievement",
-      "name": "Minecraft-achievement Widget",
-      "position": {
-        "x": 16,
-        "y": 660
-      },
-      "size": {
-        "width": 768,
-        "height": 96
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 5,
-      "instanceId": "widget_1798609654083_4"
-    },
-    {
-      "widgetId": "minecraft-death-screen",
-      "name": "Minecraft-death-screen Widget",
-      "position": {
-        "x": 16,
-        "y": 768
-      },
-      "size": {
-        "width": 768,
-        "height": 110
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1798609654083_5"
+      "zIndex": 3,
+      "instanceId": "widget_1798689601049_2"
     }
   ],
   "globalStyles": {
@@ -120,12 +68,12 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "minecraft"
+    "templateStyle": "mineral-survey"
   },
-  "templateId": "minecraft",
+  "templateId": "mineral-survey",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798609823586_hb750",
-    "updatedAt": "2026-12-30T05:50:25.646Z"
+    "revision": "rev_1798689613625_gss2r",
+    "updatedAt": "2026-12-31T04:00:17.339Z"
   }
 }
